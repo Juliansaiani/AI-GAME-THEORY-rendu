@@ -1,0 +1,12 @@
+results/comparison-data.json text eol=lf
+results/INDEX.json text eol=lf
+maps/experiments/*.xml text eol=lf
+models/*.json -text
+data/*.jsonl -text
+data/*.json -text
+scripts/train_v6_value.py text eol=lf
+scripts/compare_v6_value.py text eol=lf
+scripts/compare_v6_value_fast.py text eol=lf
+# Keep extracted evidence identical to the corresponding archive members.
+docs/experiments/local-mcts-summaries/** -text
+experiments/supercomputer-centrale/reports/** -text

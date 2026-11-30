@@ -1,0 +1,213 @@
+{
+  "archives": [
+    {
+      "archive": "results/archives/alpha-beta.zip",
+      "files": 2346,
+      "bytes": 7059371,
+      "sha256": "6242cc63c845b581b572cd96db4dc6aec45d5b2cb1d5b3799085c07d93b7f3ce"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "files": 38,
+      "bytes": 111143,
+      "sha256": "7efe72744839e6f2a33872c065089e96dd2796b1b3565e3c2e6f06029a5d8c1a"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "files": 248,
+      "bytes": 85239845,
+      "sha256": "ca5164c9f372982ac95f8a7cc9885067d3b4976d4f68433eceb43120cf25b346"
+    }
+  ],
+  "maps": [
+    {
+      "file": "maps/experiments/thetrap.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-11-21/maps/thetrap.xml",
+      "sha256": "099b33fb5bcb02535d1ed314ad1c21fdda97878dfd4bd1000ac39581af4f3f9e",
+      "original_sha256": "4a5bee60b38e3d8741f12d6ca1ac70a2d564a4420196bd11e71af8d90c09e7fe"
+    },
+    {
+      "file": "maps/experiments/testmap2.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-10-28_2026-11-02/resultats/01-parametres-28-octobre/maps/external-1-testmap2.xml",
+      "sha256": "52ba3c45041b5796d5ec67438c41b8ac2b578d9cd954e3bd50d14e203513f691",
+      "original_sha256": "b4f04a17c505aa443dbe832f8cdbeac42db1e29d5d423aa1c280aaab743b7e37"
+    },
+    {
+      "file": "maps/experiments/pursuit.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-10-28_2026-11-02/resultats/02-cartes-eloignees-29-octobre/maps/distant-pursuit.xml",
+      "sha256": "9cefce99b273603e4a8de7302736ff55dc279e10c42490da51ac82a0b6818bbf",
+      "original_sha256": "651447ec9399a6074f89e7820cafe1b0355da7a8ac6fee5c8d3349f22d1e8caf"
+    },
+    {
+      "file": "maps/experiments/distant-recruitment.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-10-28_2026-11-02/resultats/02-cartes-eloignees-29-octobre/maps/distant-recruitment.xml",
+      "sha256": "3e31462c672651923a02c6aa7f82502e72761ebb24d86498cb7a3b0904fc6b1e",
+      "original_sha256": "f820aed7fc8546f979a406b2c0046a3fd4b1cdc0b77f859f30fbe15e64379ca4"
+    },
+    {
+      "file": "maps/experiments/contact.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-10-28_2026-11-02/resultats/03-tournoi-29-31-octobre/maps/contact.xml",
+      "sha256": "71503d56aefb67737033fdf2cb38cdb764f6034d70819d3d84f01cc2d5abc6e6",
+      "original_sha256": "7919db6107c446c25b1281e5598b32ee456bf0862e01f450aea4b10ae357468f"
+    },
+    {
+      "file": "maps/experiments/diversity-a.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-10-28_2026-11-02/resultats/03-tournoi-29-31-octobre/maps/fresh-20054231.xml",
+      "sha256": "9bf334de042515011d05e012f6bf0d5ddfdcbe85bba1d2671bc475dc7d69b5f5",
+      "original_sha256": "d21787d81f87aa680b7caf7baffefa92a093ef6f17ef8a70a16541f30e138601"
+    },
+    {
+      "file": "maps/experiments/diversity-b.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-10-28_2026-11-02/resultats/03-tournoi-29-31-octobre/maps/fresh-20054232.xml",
+      "sha256": "1648d86f74ff3e83e4724809e3981e04ce262ce6b2def11795a90929ddf85a2a",
+      "original_sha256": "d0b8b63716097bf29a0da7344b673dbb38c134c01e8a1dee9de2721366e6ceaa"
+    },
+    {
+      "file": "maps/experiments/comparison.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-11-21/maps/medium-20261121.xml",
+      "sha256": "7aca188190c34bdb6252f57faf42163d0d219668e7ddc30cd2d7522d919e7c96",
+      "original_sha256": "9cb41d96e43605c053a5ef7054f078c8445c54e296b3ade4769f8b8451abfb72"
+    },
+    {
+      "file": "maps/experiments/confirmation.xml",
+      "archive": "results/archives/alpha-beta.zip",
+      "original": "docs/server-runs/julian-alpha-beta/2026-11-21/maps/confirmation-C1.xml",
+      "sha256": "a58f521d150e65362544b0dedcd9c8c930ffbfef269ea4bdf6cdadaf55a91dab",
+      "original_sha256": "f457db6881f64cba694d2db8c8129d75d95d0483e40a4c0ff9c99e827217a8d4"
+    }
+  ],
+  "comparison_data": {
+    "file": "results/comparison-data.json",
+    "sources": 36,
+    "sha256": "83b6f6e3dc1e15d2463e8fb0d26175bd36adb701668645ad5c1423a237e03f2d",
+    "line_endings": "LF"
+  },
+  "experiment_inputs": [
+    {
+      "file": "models/ab2-policy-2788914.json",
+      "bytes": 18961,
+      "sha256": "6894e052fdfe23fd00d0357dd65bbb39ed0ff0a0edbf166e71eeacfd31894993",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/models/ab2-policy-2788914.json"
+    },
+    {
+      "file": "models/v6-value-2782928.json",
+      "bytes": 61149,
+      "sha256": "4df85f71ef45a34ab8e82afaa9b097b219acf36ccda14c210c8cb5fdfbbd3bb9",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/models/v6-value-2782928.json"
+    },
+    {
+      "file": "models/v6-value-night-2784267.json",
+      "bytes": 62208,
+      "sha256": "b20e41be6cfb710a222227f50bd605bd3692b2c68439aabb581e39e3f0bb264e",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/models/v6-value-night-2784267.json"
+    },
+    {
+      "file": "data/v6-night-ab2-2784265.jsonl",
+      "bytes": 3470340,
+      "sha256": "e70e0722708be24cd18e9591517af990181911a9a1f123c7650db753a2567f3f",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-night-ab2-2784265.jsonl"
+    },
+    {
+      "file": "data/v6-training-20261127.jsonl",
+      "bytes": 3664980,
+      "sha256": "3805323fdcdd0249300e7ff066c4cd94f5f0d0750d26415b7dbed65a7ab9bf1d",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-training-20261127.jsonl"
+    },
+    {
+      "file": "data/ab2-policy-2788913.jsonl",
+      "bytes": 19143751,
+      "sha256": "4d7e245ab0425bdee2c47314e2032bba95b18adb9e4019824f72a2cf0dc0e80f",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/ab2-policy-2788913.jsonl"
+    },
+    {
+      "file": "data/v6-diverse-replies-20261129.jsonl",
+      "bytes": 4792918,
+      "sha256": "ceade5ef6477835d1e4b2ff44567473c46a0246d5e52f541e69a083c3ef21491",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-diverse-replies-20261129.jsonl"
+    },
+    {
+      "file": "data/v6-night-ab2-2784265.jsonl.metadata.json",
+      "bytes": 1306,
+      "sha256": "86395cac1e7673b4a1415d39b2b0e70614d8b53eb36af23ade95b22b7e908961",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-night-ab2-2784265.jsonl.metadata.json"
+    },
+    {
+      "file": "data/v6-diverse-v5-20261129.jsonl",
+      "bytes": 3688153,
+      "sha256": "c3254c2f505f54c6416a3ae678ce97c0adcdcd64fcdd9a27bc677b4a00cac409",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-diverse-v5-20261129.jsonl"
+    },
+    {
+      "file": "data/v6-night-v5-2784266.jsonl",
+      "bytes": 2878115,
+      "sha256": "115fdeef374d633e8f0660dbcd225e04e8c2f39faba7156f2df2e7d65596548c",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-night-v5-2784266.jsonl"
+    },
+    {
+      "file": "data/v6-night-v5-2784266.jsonl.metadata.json",
+      "bytes": 1268,
+      "sha256": "32270c222aa4a6c6f9c5386ee24b0e7e934a70615d1d1cc0c0420f7badca1399",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-night-v5-2784266.jsonl.metadata.json"
+    },
+    {
+      "file": "data/v6-diverse-controle-20261129.jsonl",
+      "bytes": 5328743,
+      "sha256": "0aa01f559962ec5cdb1c783165b3a02697ab64213f6640318899ad465b5ba709",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-diverse-controle-20261129.jsonl"
+    },
+    {
+      "file": "data/v6-pilot.jsonl",
+      "bytes": 27967,
+      "sha256": "eac8d5743202d049def5f9f62fd59efe8cf98b5bcb54b0313bf8b46feaef8280",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "original": "experiments/supercomputer-centrale/archives/datasets.tar.gz",
+      "tar_member": ".local/datasets/v6-pilot.jsonl"
+    }
+  ],
+  "report_locations": [
+    {
+      "directory": "experiments/supercomputer-centrale/reports/all-pairs-tournament",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "archive_prefix": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301"
+    },
+    {
+      "directory": "experiments/supercomputer-centrale/reports/width-comparison",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "archive_prefix": "experiments/supercomputer-centrale/reports/ab2-width-overnight-20270331"
+    },
+    {
+      "directory": "experiments/supercomputer-centrale/reports/hybrid-time-control",
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "archive_prefix": "experiments/supercomputer-centrale/reports/ab2-mcts-time-control-20270501"
+    }
+  ]
+}

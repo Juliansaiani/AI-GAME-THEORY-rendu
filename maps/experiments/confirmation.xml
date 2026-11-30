@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Map Rows="12" Columns="14">
+  <Humans X="4" Y="0" Count="10" />
+  <Humans X="10" Y="2" Count="7" />
+  <Vampires X="6" Y="4" Count="10" />
+  <Humans X="13" Y="4" Count="9" />
+  <Humans X="0" Y="7" Count="9" />
+  <Werewolves X="7" Y="7" Count="10" />
+  <Humans X="3" Y="9" Count="7" />
+  <Humans X="9" Y="11" Count="10" />
+</Map>

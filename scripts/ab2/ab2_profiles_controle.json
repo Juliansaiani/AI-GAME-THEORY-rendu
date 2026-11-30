@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-21",
+  "profiles": {
+    "reference_risk_tie": "ab2risktie:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+    "control": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+    "risk_order_only": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000,group_cover=False",
+    "group_coverage_only": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000,risk_ties=False"
+  },
+  "defaults": {
+    "risk_ties": true,
+    "group_cover": true,
+    "cover_slots": 2,
+    "thinking_seconds": 1.5
+  },
+  "notes": [
+    "Switch-only profiles are diagnostic ablations, not separately validated tournament winners.",
+    "The search ceiling is not a measured average depth.",
+    "Width stays seven: up to two candidate places are reserved, not added to the width.",
+    "Actual root search values remain primary; local risks and escape scores order candidates.",
+    "This file is a local addition; older published profiles and main.py defaults remain unchanged."
+  ]
+}

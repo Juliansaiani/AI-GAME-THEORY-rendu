@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "kind": "v5",
+ "agents": [
+  "mcts-v6:iterations=100000",
+  "mcts-v5:iterations=100000"
+ ],
+ "games": 48,
+ "decisions": 2801,
+ "maps": 12,
+ "dataset_sha256": "115fdeef374d633e8f0660dbcd225e04e8c2f39faba7156f2df2e7d65596548c",
+ "campaign_manifest_sha256": "3f46e2b21a503b84bc3a501b1243ee99567fe656324d87a6cede96ef1ea20ba7",
+ "varied_source_sha256": {
+  "scripts/compare_v6_ab2_varied.py": "a6c09e6808a46cd8fdbe7205b82c15e2c005328c987452f70c81bf4a4929c28d",
+  "scripts/export_v6_examples.py": "d7a2f6f983529e088a93ea2f3b52f152a8a8df1bfcd38247f3640b91422f8647",
+  "scripts/mcts_v5/__init__.py": "4d6f3bd35232507289b4c3903eecac318ce4c52a26db2859f1dee50b8843b01e",
+  "scripts/mcts_v5/agent.py": "1befa9c18657b4bd4f256d22a5488e7bf5067084a2b56e88df3e89b97f1e7236",
+  "scripts/mcts_v5/value.py": "11664abbe61fc8f5e8e6a9cd7c860d291ce22c0704b491a49983e0e5ae8b28a1",
+  "scripts/mcts_v6/__init__.py": "22ceaf819fe6145e8dc4d3cd5a81d34d8341c2e200c49b416624a11be72e791a",
+  "scripts/mcts_v6/agent.py": "e142fa3117f3a39b104aa46efda0e80ab945ee26475efce27862f763f5d5422e",
+  "scripts/mcts_v6/value.py": "4f50fe9eca222b417d55fc35e135412bcfae53dda7aa31dcbf55464d8d1db08a"
+ },
+ "limitation": "Only exact map overlap is checked; transformations are not grouped."
+}

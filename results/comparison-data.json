@@ -1,0 +1,913 @@
+{
+  "description": "Measured summaries. Full per-turn records and original wording remain in the source archives.",
+  "alpha_beta": {
+    "new_games": 16,
+    "reused_reference_games": 8,
+    "verification": {
+      "development": {
+        "games": 8,
+        "legal_decisions": 616,
+        "max_seconds_both_agents": 1.508148999986588,
+        "bootstrap_or_internal_fallbacks": 0
+      },
+      "confirmation": {
+        "games": 8,
+        "legal_decisions": 1342,
+        "max_seconds_both_agents": 1.5131605000060517,
+        "bootstrap_or_internal_fallbacks": 0
+      }
+    },
+    "summary_rows": [
+      {
+        "agent": "RiskTie / development",
+        "games": 8,
+        "wins": 4,
+        "draws": 1,
+        "losses": 3,
+        "score": 0.5625,
+        "decisions": 274,
+        "mean_seconds": 1.496069733211844,
+        "max_seconds": 1.5035592999993241,
+        "mean_depth": 9.208029197080291,
+        "max_depth": 24
+      },
+      {
+        "agent": "Controle / development",
+        "games": 8,
+        "wins": 5,
+        "draws": 2,
+        "losses": 1,
+        "score": 0.75,
+        "decisions": 310,
+        "mean_seconds": 1.4638505319354027,
+        "max_seconds": 1.5067776000068989,
+        "mean_depth": 10.983870967741936,
+        "max_depth": 24
+      },
+      {
+        "agent": "RiskTie / confirmation",
+        "games": 4,
+        "wins": 0,
+        "draws": 2,
+        "losses": 2,
+        "score": 0.25,
+        "decisions": 272,
+        "mean_seconds": 1.471753491175792,
+        "max_seconds": 1.5023068000009516,
+        "mean_depth": 7.084558823529412,
+        "max_depth": 24
+      },
+      {
+        "agent": "Controle / confirmation",
+        "games": 4,
+        "wins": 2,
+        "draws": 2,
+        "losses": 0,
+        "score": 0.75,
+        "decisions": 400,
+        "mean_seconds": 1.4419153484997878,
+        "max_seconds": 1.5131605000060517,
+        "mean_depth": 9.115,
+        "max_depth": 24
+      },
+      {
+        "agent": "RiskTie / total",
+        "games": 12,
+        "wins": 4,
+        "draws": 3,
+        "losses": 5,
+        "score": 0.4583333333333333,
+        "decisions": 546,
+        "mean_seconds": 1.4839561474356422,
+        "max_seconds": 1.5035592999993241,
+        "mean_depth": 8.15018315018315,
+        "max_depth": 24
+      },
+      {
+        "agent": "Controle / total",
+        "games": 12,
+        "wins": 7,
+        "draws": 4,
+        "losses": 1,
+        "score": 0.75,
+        "decisions": 710,
+        "mean_seconds": 1.4514926821125211,
+        "max_seconds": 1.5131605000060517,
+        "mean_depth": 9.930985915492958,
+        "max_depth": 24
+      }
+    ],
+    "games": [
+      {
+        "map_name": "thetrap",
+        "a_species": "vampires",
+        "first": "vampires",
+        "seed": 2026112100,
+        "a_score": 1.0,
+        "winner": "vampires",
+        "termination": "elimination",
+        "plies": 195,
+        "final_populations": {
+          "vampires": 7,
+          "werewolves": 0
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 98,
+        "mean_seconds": 1.4771782285712032,
+        "max_seconds": 1.5067776000068989,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "thetrap",
+        "a_species": "werewolves",
+        "first": "vampires",
+        "seed": 2026112101,
+        "a_score": 0.5,
+        "winner": null,
+        "termination": "elimination",
+        "plies": 2,
+        "final_populations": {
+          "vampires": 0,
+          "werewolves": 0
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 1,
+        "mean_seconds": 1.500251199991908,
+        "max_seconds": 1.500251199991908,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "thetrap",
+        "a_species": "vampires",
+        "first": "werewolves",
+        "seed": 2026112102,
+        "a_score": 1.0,
+        "winner": "vampires",
+        "termination": "elimination",
+        "plies": 2,
+        "final_populations": {
+          "vampires": 1,
+          "werewolves": 0
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 1,
+        "mean_seconds": 1.5002228999946965,
+        "max_seconds": 1.5002228999946965,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "thetrap",
+        "a_species": "werewolves",
+        "first": "werewolves",
+        "seed": 2026112103,
+        "a_score": 1.0,
+        "winner": "werewolves",
+        "termination": "elimination",
+        "plies": 51,
+        "final_populations": {
+          "vampires": 0,
+          "werewolves": 6
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 26,
+        "mean_seconds": 1.5002096153833777,
+        "max_seconds": 1.5006808000034653,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "medium-20261121",
+        "a_species": "vampires",
+        "first": "vampires",
+        "seed": 2026212103,
+        "a_score": 0.0,
+        "winner": "werewolves",
+        "termination": "elimination",
+        "plies": 39,
+        "final_populations": {
+          "vampires": 0,
+          "werewolves": 23
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 20,
+        "mean_seconds": 1.5002178799994,
+        "max_seconds": 1.5003246999986004,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "medium-20261121",
+        "a_species": "werewolves",
+        "first": "vampires",
+        "seed": 2026212104,
+        "a_score": 1.0,
+        "winner": "werewolves",
+        "termination": "elimination",
+        "plies": 64,
+        "final_populations": {
+          "vampires": 0,
+          "werewolves": 22
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 32,
+        "mean_seconds": 1.5002426156261208,
+        "max_seconds": 1.5004816000000574,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "medium-20261121",
+        "a_species": "vampires",
+        "first": "werewolves",
+        "seed": 2026212105,
+        "a_score": 0.5,
+        "winner": null,
+        "termination": "ply_limit",
+        "plies": 200,
+        "final_populations": {
+          "vampires": 52,
+          "werewolves": 52
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 100,
+        "mean_seconds": 1.4100509609996517,
+        "max_seconds": 1.5065085999958683,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "medium-20261121",
+        "a_species": "werewolves",
+        "first": "werewolves",
+        "seed": 2026212106,
+        "a_score": 1.0,
+        "winner": "werewolves",
+        "termination": "elimination",
+        "plies": 63,
+        "final_populations": {
+          "vampires": 0,
+          "werewolves": 20
+        },
+        "stage": "development",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 32,
+        "mean_seconds": 1.5002205312516708,
+        "max_seconds": 1.500361400001566,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "vampires",
+        "first": "vampires",
+        "seed": 2026112117,
+        "a_score": 0.0,
+        "winner": "werewolves",
+        "termination": "elimination",
+        "plies": 27,
+        "final_populations": {
+          "vampires": 0,
+          "werewolves": 4
+        },
+        "stage": "confirmation",
+        "agent": "ab2risktie:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 14,
+        "mean_seconds": 1.50022014285787,
+        "max_seconds": 1.500342700004694,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "vampires",
+        "first": "vampires",
+        "seed": 2026112117,
+        "a_score": 1.0,
+        "winner": "vampires",
+        "termination": "ply_limit",
+        "plies": 200,
+        "final_populations": {
+          "vampires": 42,
+          "werewolves": 8
+        },
+        "stage": "confirmation",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 100,
+        "mean_seconds": 1.4382329409995873,
+        "max_seconds": 1.5023329999967245,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "werewolves",
+        "first": "vampires",
+        "seed": 2026112118,
+        "a_score": 0.5,
+        "winner": null,
+        "termination": "ply_limit",
+        "plies": 200,
+        "final_populations": {
+          "vampires": 26,
+          "werewolves": 26
+        },
+        "stage": "confirmation",
+        "agent": "ab2risktie:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 100,
+        "mean_seconds": 1.4612471389990243,
+        "max_seconds": 1.5003755999932764,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "werewolves",
+        "first": "vampires",
+        "seed": 2026112118,
+        "a_score": 0.5,
+        "winner": null,
+        "termination": "ply_limit",
+        "plies": 200,
+        "final_populations": {
+          "vampires": 26,
+          "werewolves": 26
+        },
+        "stage": "confirmation",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 100,
+        "mean_seconds": 1.4614186959996005,
+        "max_seconds": 1.5042590999946697,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "vampires",
+        "first": "werewolves",
+        "seed": 2026112119,
+        "a_score": 0.5,
+        "winner": null,
+        "termination": "ply_limit",
+        "plies": 200,
+        "final_populations": {
+          "vampires": 26,
+          "werewolves": 26
+        },
+        "stage": "confirmation",
+        "agent": "ab2risktie:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 100,
+        "mean_seconds": 1.4617559779986913,
+        "max_seconds": 1.5017106000013882,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "vampires",
+        "first": "werewolves",
+        "seed": 2026112119,
+        "a_score": 1.0,
+        "winner": "vampires",
+        "termination": "ply_limit",
+        "plies": 200,
+        "final_populations": {
+          "vampires": 58,
+          "werewolves": 9
+        },
+        "stage": "confirmation",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 100,
+        "mean_seconds": 1.4598074469999118,
+        "max_seconds": 1.5003740999964066,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "werewolves",
+        "first": "werewolves",
+        "seed": 2026112120,
+        "a_score": 0.0,
+        "winner": "vampires",
+        "termination": "elimination",
+        "plies": 115,
+        "final_populations": {
+          "vampires": 18,
+          "werewolves": 0
+        },
+        "stage": "confirmation",
+        "agent": "ab2risktie:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 58,
+        "mean_seconds": 1.5002337224143738,
+        "max_seconds": 1.5023068000009516,
+        "faults": 0,
+        "timeouts": 0
+      },
+      {
+        "map_name": "confirmation-C1",
+        "a_species": "werewolves",
+        "first": "werewolves",
+        "seed": 2026112120,
+        "a_score": 0.5,
+        "winner": null,
+        "termination": "ply_limit",
+        "plies": 200,
+        "final_populations": {
+          "vampires": 36,
+          "werewolves": 36
+        },
+        "stage": "confirmation",
+        "agent": "ab2controle:depth=1,max_depth=24,width=7,extra=0,tt_size=50000",
+        "decisions": 100,
+        "mean_seconds": 1.4082023100000516,
+        "max_seconds": 1.5131605000060517,
+        "faults": 0,
+        "timeouts": 0
+      }
+    ]
+  },
+  "mcts_comparisons": [
+    {
+      "comparison": "mcts-v1-vs-julian-ab2-width7",
+      "games": 32,
+      "wins": 11,
+      "draws": 7,
+      "losses": 14,
+      "score": 0.453125,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v1-vs-julian-ab2-width7/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v1-vs-julian-ab2-width7/report.md"
+    },
+    {
+      "comparison": "mcts-v2-vs-v1",
+      "games": 32,
+      "wins": 9,
+      "draws": 1,
+      "losses": 22,
+      "score": 0.296875,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v2-vs-v1/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v2-vs-v1/report.md"
+    },
+    {
+      "comparison": "mcts-v3-vs-v1",
+      "games": 32,
+      "wins": 11,
+      "draws": 1,
+      "losses": 20,
+      "score": 0.359375,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v3-vs-v1/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v3-vs-v1/report.md"
+    },
+    {
+      "comparison": "mcts-v4-exploration-vs-v1",
+      "games": 32,
+      "wins": 13,
+      "draws": 1,
+      "losses": 18,
+      "score": 0.421875,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v4-exploration-vs-v1/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v4-exploration-vs-v1/report.md"
+    },
+    {
+      "comparison": "mcts-v4-vs-v1",
+      "games": 32,
+      "wins": 14,
+      "draws": 1,
+      "losses": 17,
+      "score": 0.453125,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v4-vs-v1/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v4-vs-v1/report.md"
+    },
+    {
+      "comparison": "mcts-v5-vs-julian-ab2-width7",
+      "games": 32,
+      "wins": 13,
+      "draws": 11,
+      "losses": 8,
+      "score": 0.578125,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v5-vs-julian-ab2-width7/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v5-vs-julian-ab2-width7/report.md"
+    },
+    {
+      "comparison": "mcts-v6-vs-ab2-workers6",
+      "games": 32,
+      "wins": 16,
+      "draws": 10,
+      "losses": 6,
+      "score": 0.65625,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v6-vs-ab2-workers6/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v6-vs-ab2-workers6/report.md"
+    },
+    {
+      "comparison": "mcts-v6-vs-v5-workers6",
+      "games": 32,
+      "wins": 16,
+      "draws": 4,
+      "losses": 12,
+      "score": 0.5625,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v6-vs-v5-workers6/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v6-vs-v5-workers6/report.md"
+    },
+    {
+      "comparison": "mcts-v7-vs-v6",
+      "games": 32,
+      "wins": 8,
+      "draws": 5,
+      "losses": 19,
+      "score": 0.328125,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v7-vs-v6/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v7-vs-v6/report.md"
+    },
+    {
+      "comparison": "mcts-v8-vs-v6",
+      "games": 32,
+      "wins": 11,
+      "draws": 2,
+      "losses": 19,
+      "score": 0.375,
+      "source_path": "docs/experiments/local-mcts-summaries/mcts-v8-vs-v6/report.md",
+      "source_archive": "results/archives/mcts.zip",
+      "source_member": "docs/experiments/local-mcts-summaries/mcts-v8-vs-v6/report.md"
+    }
+  ],
+  "round_robin_pairs": [
+    {
+      "comparison": "ab2-nn-vs-hybrid",
+      "games": 96,
+      "wins": 25,
+      "draws": 45,
+      "losses": 26,
+      "score": 0.4947916666666667,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/ab2-nn-vs-hybrid/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-nn-vs-hybrid/report.md"
+    },
+    {
+      "comparison": "ab2-nn-vs-v1",
+      "games": 96,
+      "wins": 67,
+      "draws": 9,
+      "losses": 20,
+      "score": 0.7447916666666666,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/ab2-nn-vs-v1/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-nn-vs-v1/report.md"
+    },
+    {
+      "comparison": "ab2-vs-ab2-nn",
+      "games": 96,
+      "wins": 24,
+      "draws": 47,
+      "losses": 25,
+      "score": 0.4947916666666667,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/ab2-vs-ab2-nn/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-ab2-nn/report.md"
+    },
+    {
+      "comparison": "ab2-vs-hybrid",
+      "games": 96,
+      "wins": 19,
+      "draws": 46,
+      "losses": 31,
+      "score": 0.4375,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/ab2-vs-hybrid/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-hybrid/report.md"
+    },
+    {
+      "comparison": "ab2-vs-v1",
+      "games": 96,
+      "wins": 61,
+      "draws": 9,
+      "losses": 26,
+      "score": 0.6822916666666666,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/ab2-vs-v1/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-v1/report.md"
+    },
+    {
+      "comparison": "ab2-vs-v6",
+      "games": 96,
+      "wins": 59,
+      "draws": 7,
+      "losses": 30,
+      "score": 0.6510416666666666,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/ab2-vs-v6/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-v6/report.md"
+    },
+    {
+      "comparison": "ab2-vs-v6-nn",
+      "games": 96,
+      "wins": 67,
+      "draws": 2,
+      "losses": 27,
+      "score": 0.7083333333333334,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/ab2-vs-v6-nn/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-v6-nn/report.md"
+    },
+    {
+      "comparison": "hybrid-vs-v1",
+      "games": 96,
+      "wins": 64,
+      "draws": 7,
+      "losses": 25,
+      "score": 0.703125,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/hybrid-vs-v1/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/hybrid-vs-v1/report.md"
+    },
+    {
+      "comparison": "v6-nn-vs-ab2-nn",
+      "games": 96,
+      "wins": 28,
+      "draws": 1,
+      "losses": 67,
+      "score": 0.296875,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/v6-nn-vs-ab2-nn/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-nn-vs-ab2-nn/report.md"
+    },
+    {
+      "comparison": "v6-nn-vs-hybrid",
+      "games": 96,
+      "wins": 28,
+      "draws": 8,
+      "losses": 60,
+      "score": 0.3333333333333333,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/v6-nn-vs-hybrid/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-nn-vs-hybrid/report.md"
+    },
+    {
+      "comparison": "v6-nn-vs-v1",
+      "games": 96,
+      "wins": 45,
+      "draws": 1,
+      "losses": 50,
+      "score": 0.4739583333333333,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/v6-nn-vs-v1/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-nn-vs-v1/report.md"
+    },
+    {
+      "comparison": "v6-vs-ab2-nn",
+      "games": 96,
+      "wins": 32,
+      "draws": 7,
+      "losses": 57,
+      "score": 0.3697916666666667,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/v6-vs-ab2-nn/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-ab2-nn/report.md"
+    },
+    {
+      "comparison": "v6-vs-hybrid",
+      "games": 96,
+      "wins": 30,
+      "draws": 4,
+      "losses": 62,
+      "score": 0.3333333333333333,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/v6-vs-hybrid/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-hybrid/report.md"
+    },
+    {
+      "comparison": "v6-vs-v1",
+      "games": 96,
+      "wins": 43,
+      "draws": 5,
+      "losses": 48,
+      "score": 0.4739583333333333,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/v6-vs-v1/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-v1/report.md"
+    },
+    {
+      "comparison": "v6-vs-v6-nn",
+      "games": 96,
+      "wins": 42,
+      "draws": 4,
+      "losses": 50,
+      "score": 0.4583333333333333,
+      "source_path": "experiments/supercomputer-centrale/reports/all-pairs-tournament/v6-vs-v6-nn/report.md",
+      "source_archive": "results/archives/supercomputer-centrale.zip",
+      "source_member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-v6-nn/report.md"
+    }
+  ],
+  "sources": [
+    {
+      "archive": "results/archives/alpha-beta.zip",
+      "member": "docs/server-runs/julian-alpha-beta/2026-11-21/RESULTATS_VERIFIES.json",
+      "sha256": "cfec9287f92b7f46201bab3d499497a40006a59e61e9f6dfec3dc0f155fce5f9"
+    },
+    {
+      "archive": "results/archives/alpha-beta.zip",
+      "member": "docs/server-runs/julian-alpha-beta/2026-11-21/development-report.json",
+      "sha256": "9f33fa8d05569af103edaeaf73d7f40573b295ca1488db01ee2e83a8f727d5d6"
+    },
+    {
+      "archive": "results/archives/alpha-beta.zip",
+      "member": "docs/server-runs/julian-alpha-beta/2026-11-21/confirmation-report.json",
+      "sha256": "b7bb81b53cf2f8a275d9a5226cc3800362dd113de5720edb700f61f079923529"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v1-vs-julian-ab2-width7/report.md",
+      "sha256": "08d1ef6e903febb85700e9e76e20a43ed63ba187546a62256afdfc6500390afd"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v2-vs-v1/report.md",
+      "sha256": "015a2ac4cffcf521f291423490aba816fe07902eda82d1ede95f13aafe28f5f9"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v3-vs-v1/report.md",
+      "sha256": "8d3aa190519c345396cf6c57332ff339abb8f2a4aa24ce9443a4af808794a540"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v4-exploration-vs-v1/report.md",
+      "sha256": "78d75fca7669393005a02b5e4ddd9ed98957f6cf904d51c20b2e46f5714dd067"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v4-vs-v1/report.md",
+      "sha256": "72b28e65853ce3fe34efe35df34c1b3c6aa0ba2c102ea586e824ea9bdfcb8b9d"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v5-vs-julian-ab2-width7/report.md",
+      "sha256": "55dc87a7a19f8a04aa1049aea6fa767d4249dfe4e002261a88539c469762ffb0"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v6-vs-ab2-workers6/report.md",
+      "sha256": "661afc1a11889f92c0a133cc9d6f75ddac5358b1ddde3a785372b90a44edf136"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v6-vs-v5-workers6/report.md",
+      "sha256": "b9064655add1b26c306d4313961eb78bbb3dc413952a5084999af1d47591b75c"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v7-vs-v6/report.md",
+      "sha256": "ff2b5a2fa24bdeb7db3120c24d2b958368ba1e1f7350ac7a3b303028d5980cc2"
+    },
+    {
+      "archive": "results/archives/mcts.zip",
+      "member": "docs/experiments/local-mcts-summaries/mcts-v8-vs-v6/report.md",
+      "sha256": "4e161586b0912c93bd7c3f680ac94044826c38fa61544d2d6c72ae5ea8f46fca"
+    },
+    {
+      "archive": "results/archives/alpha-beta.zip",
+      "member": "docs/TEAM_EXPERIMENT_HANDOFF.md",
+      "sha256": "6d5572450a2200deb508efa785e4a43202d36d67f06d0975cc097a220f2cd48c",
+      "original_sha256": "5f76a800ab72c2513482140d3be08a58b1585b26c5c4b58a35eac3c46b96c3bf",
+      "revision": "Documentation wording only; measured values unchanged"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/ab2-mcts-time-control-20270501/full-v6/report.md",
+      "sha256": "75ae18d21f2cf70ddd5ea2d3fd8a7c4e71bc1e41c90eff2d8cce924f15ad9c44"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/ab2-mcts-time-control-20270501/hybrid-ab2/report.md",
+      "sha256": "ce0f86f5f625822ff879f79b3f579f49cce4ba24a3628eec5656d1283a21a91b"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/ab2-mcts-time-control-20270501/hybrid-v6/report.md",
+      "sha256": "06d4faf8393457d240e194e39de95cc3e94e3042f3995f061100a24d3c9dd129"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/ab2-mcts-time-control-20270501/summary.md",
+      "sha256": "3bfdf35d628e9df17976548995d72941856063bf8b2a6484a95617bafbfa953e"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/ab2-mcts-time-control-20270501/time-only-ab2/report.md",
+      "sha256": "d1c85593ad6a95794243378862903232d15207b80e92a233509116960de707d0"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/ab2-mcts-time-control-20270501/time-only-v6/report.md",
+      "sha256": "8bd38397e9d703a894d03dfd381e6360586397d4de416054aa14915a76f118b9"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-nn-vs-hybrid/report.md",
+      "sha256": "5fe91133837807830d0015ee9a7a547b454b094dbe9cc5ecec956cc056c72d67"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-nn-vs-v1/report.md",
+      "sha256": "a7986b8f8c31a984f48cd0e85a4fda5043af87a2787cd07ccb3af36a593912af"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-ab2-nn/report.md",
+      "sha256": "a4da06495bac7a3ebdeb42bac3742c8a310e2f94c38d23e840f106959bf9ac90"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-hybrid/report.md",
+      "sha256": "019d00f9b9c27b09342e9562d43dd5b65ea778ca4b17a0ead1ccacbf2783ea28"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-v1/report.md",
+      "sha256": "947d0452f829472f0ce3be54580d5edc8af2aeb27e4b33f61bc379a54edf2382"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-v6/report.md",
+      "sha256": "7a0a6ec4fb997d88eeadac9cbce2984c50c9f84c6d46889fd86df5e1ecc195f8"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/ab2-vs-v6-nn/report.md",
+      "sha256": "2d55b4bb6f15e03ca07a8941b98712e3fd181fddf3d5a2fd5ba9fec7feecb403"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/hybrid-vs-v1/report.md",
+      "sha256": "68d47dcc4ddb46e21ca2f8956e4dc3d4c1204fb5a3d476445b26285b0bdb14ce"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/summary.md",
+      "sha256": "1d7f193962e5f61e0598d6ec6a17a6811097f7e086c2dbc7a2560463b0835f21"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-nn-vs-ab2-nn/report.md",
+      "sha256": "b8980d008350a4565df8149be3301c1a109abd64be46abe3f2e5dd380fe0857d"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-nn-vs-hybrid/report.md",
+      "sha256": "77a29de3955331f59270a16ce71acdb3b36ef4c6300c5e65bf60722c8cbf2316"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-nn-vs-v1/report.md",
+      "sha256": "fb545b18664c435d5844f0332203c34062f3bbfaa082150944de9d57c11ccc1a"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-ab2-nn/report.md",
+      "sha256": "15ef53a12b8a900fa8aa02e519b5a48e123a807b155fa1fb75cb6ca367143735"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-hybrid/report.md",
+      "sha256": "e9f6cd8e1066426f3027dc0f85bef45f2a7f6da67c65a4fdfb38326dbc4dd71e"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-v1/report.md",
+      "sha256": "26fbce8a0867d5441a487a98ea48ee134db319ad4f48d16335d3b9a98f31d82f"
+    },
+    {
+      "archive": "results/archives/supercomputer-centrale.zip",
+      "member": "experiments/supercomputer-centrale/reports/overnight-round-robin-20270301/v6-vs-v6-nn/report.md",
+      "sha256": "a76894cc3b90bbbb1afb4c2e00fc423aa20f0099568f3a1f320b500042110001"
+    }
+  ],
+  "historical_sources": [
+    {
+      "archive": "results/archives/alpha-beta.zip",
+      "members": [
+        "docs/history/COMMON_BASE.md",
+        "docs/history/PROGRESS.md",
+        "docs/history/RESULTS.md"
+      ],
+      "purpose": "Early development settings and checks; historical snapshot, not current deployment status."
+    }
+  ]
+}
