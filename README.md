@@ -157,15 +157,6 @@ We played the tournament under the name **MCTSV6 X AB2**. To send that same name
 ```bash
 python tournament_bot.py --name "MCTSV6 X AB2" SERVER_IP SERVER_PORT
 ```
-
-If the tournament launcher adds the IP address and port automatically, give it the command through `--name "MCTSV6 X AB2"`; it will append those two arguments. Without `--name`, the bot identifies itself as `AI-GAME-THEORY`.
-
-Run the test suite:
-
-```bash
-python -B -m unittest discover -s tests -t . -v
-```
-
 The [validation guide](docs/VALIDATION.md) documents the bot ZIP, mock protocol tests and local server checks. The actual tournament machine, server configuration and network should be checked in the competition environment. [Client tests](tests/test_tournament_hybrid_client.py) / [server smoke-test script](scripts/smoke_tournament_server.py) / [source bundle](deliverables/bot.zip).
 
 For a six-agent preflight without starting games (Python 3.12+ for fast neural inference):
